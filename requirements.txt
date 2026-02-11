@@ -1,0 +1,6 @@
+streamlit         # Interface web
+pandas            # Manipulation CSV
+numpy             # Calculs
+tensorflow        # LSTM uniquement (pas YOLO !)
+matplotlib        # Graphiques (optionnel)
+scikit-learn

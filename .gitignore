@@ -1,0 +1,57 @@
+# ═══════════════════════════════════════════════════════════
+# .gitignore pour projet_ir_sentiment
+# ═══════════════════════════════════════════════════════════
+
+# ─── Environnements virtuels Python ────────────────────────
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ─── Fichiers Python ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ─── models ─────────────────────────────────────────
+*.pt
+modèle/*.pt
+
+# ─── video ─────────────────────────────────────────
+vidéo
+*.mp4
+vidéo/*.mp4
+
+
+# ─── Logs et caches ─────────────────────────────────────────
+*.log
+logs/
+.cache/
+*.cache
+
+# ─── IDEs et éditeurs ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ─── Streamlit ──────────────────────────────────────────────
+.streamlit/
+
+# ─── Fichiers système ───────────────────────────────────────
+Thumbs.db
+.DS_Store
+
+# ─── Fichiers temporaires ───────────────────────────────────
+tmp/
+temp/
+*.tmp
+
+# ─── NLTK data  ──────────────────
+nltk_data/
