@@ -58,7 +58,7 @@ TrafficVision AI est un système complet d'analyse du trafic routier utilisant l
 
 ### 1. Cloner le projet
 ```bash
-git clone https://github.com/votre-nom/trafficvision-ai.git
+git clone https://github.com/zakaria-eddm/TrafficVision-AI.git
 cd trafficvision-ai
 ```
 
